@@ -1,109 +1,132 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Nuelav Company — Urban Brand & Smart Innovation</title>
-  <meta name="description" content="Nuelav Company — Urban Brand & Smart Innovation. Proyectos inteligentes como Likiliki: diseño, producto y estrategia urbana." />
-  <meta property="og:title" content="Nuelav Company — Urban Brand & Smart Innovation" />
-  <meta property="og:description" content="Proyectos urbanos y soluciones smart: diseño, innovación y producto." />
-  <meta property="og:image" content="logo-og.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Nuelav Company — Urban Brand & Smart Innovation. Product design, branding and smart consulting." />
+  <style>
+    /* Simple, clean and responsive styles – tweak later in styles.css if you want */
+    :root{
+      --bg: #faf9f7;
+      --muted: #6b6b6b;
+      --accent: #b8874a; /* warm gold */
+      --accent-contrast: #ffffff;
+      --card: #ffffff;
+      --radius: 10px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%; margin:0; background:var(--bg); color:#222;}
+    .container{max-width:1100px; margin:0 auto; padding:36px 20px;}
+    header{display:flex; align-items:center; justify-content:space-between; gap:20px;}
+    .brand{display:flex; align-items:center; gap:14px;}
+    .brand img{width:58px; height:58px; object-fit:contain;}
+    nav a{margin-left:18px; text-decoration:none; color:#444; font-weight:600;}
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:40px; align-items:center; margin:36px 0;}
+    .hero h1{font-size:40px; margin:0 0 12px;}
+    .hero p.lead{color:var(--muted); line-height:1.6; margin:0 0 20px;}
+    .btn{display:inline-block; background:var(--accent); color:var(--accent-contrast); padding:12px 18px; border-radius:8px; text-decoration:none; font-weight:700;}
+    .card{background:linear-gradient(180deg,#fff 0%, #f6f6f6 100%); padding:24px; border-radius:var(--radius); box-shadow: 0 8px 20px rgba(0,0,0,0.06); width:100%;}
+    .grid{display:grid; grid-template-columns:1fr 320px; gap:40px; align-items:start; margin:48px 0;}
+    h2{margin:0 0 12px; font-size:20px;}
+    ul{margin:8px 0 0 18px;}
+    footer{border-top:1px solid #eee; padding:24px 0; color:var(--muted); font-size:14px; margin-top:60px;}
+    .muted{color:var(--muted);}
+    /* button outline style for external link */
+    .btn-outline{display:inline-block; padding:10px 14px; border-radius:8px; border:1px solid #c9b6a1; background:#fff; color:#5a4a3e; text-decoration:none; font-weight:600;}
+    /* responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr;}
+      nav{display:none;}
+    }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
+  <div class="container">
+    <header>
       <div class="brand">
-        <img src="logo.png" alt="Nuelav Company" class="logo" />
+        <!-- Replace logo.png with your actual logo filename if different -->
+        <img src="logo.png" alt="Nuelav Company logo" />
+        <div>
+          <div style="font-weight:700; font-size:16px;">Nuelav Company</div>
+          <div style="font-size:12px; color:var(--muted)">Urban Brand & Smart Innovation</div>
+        </div>
       </div>
-      <nav class="nav">
-        <a href="#about">Sobre</a>
-        <a href="#vision">Visión</a>
-        <a href="#projects">Proyectos</a>
-        <a href="#contact">Contacto</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#vision">Vision</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <h1>Nuelav Company</h1>
-          <p class="tagline">Urban Brand & Smart Innovation</p>
-          <p class="lead">Diseñamos productos y experiencias urbanas que funcionan: estrategia, producto y ejecución.</p>
-          <p><a class="btn" href="#contact">Hablemos</a></p>
-        </div>
-        <div class="hero-image">
-          <img src="hero.jpg" alt="Portada Nuelav Company" />
-        </div>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">We design modern brands and urban experiences</h1>
+        <p class="lead">Nuelav Company creates strategic, design-driven products and experiences for cities and teams — combining creativity, research and technology.</p>
+        <a class="btn" href="#contact">Let's talk</a>
       </div>
-    </section>
-
-    <section id="about" class="section about">
-      <div class="container">
-        <h2>Sobre Nuelav Company </h2>
-        <p>Nuelav Company es un estudio de marca urbana y soluciones smart. Ayudamos a equipos y ciudades a crear productos con impacto social y comercial.</p>
-      </div>
-    </section>
-
-    <section id="vision" class="section vision">
-      <div class="container">
-        <h2>Nuestra visión</h2>
-        <p>Creemos en la innovación aplicada: proyectos que combinan diseño, datos y tecnología para mejorar la vida en la ciudad.</p>
-      </div>
-    </section>
-
-    <section id="projects" class="section projects">
-      <div class="container grid">
-        <div>
-          <h3>Smart Projects</h3>
-          <p><strong>Liqui Liqui</strong> es un snack BIO de plátano verde ecuatoriano.  
-Un producto auténtico donde la tierra, la cultura y el trabajo artesanal se expresan con sabor, tradición y amor.  
-Natural, versátil y delicioso para disfrutar en desayunos y como aperitivo.</p>
-
-<p>
- <p>
- <p>
-   <a class="btn-outline" href="https://www.liquiliqui.es" target="_blank">
-  Sitio oficial de Liqui Liqui
-</a>
-</p>
-<ul>
-  <li>Diseño de producto</li>
-   <li>Estrategia go-to-market</li>
-   <li>Validación urbana</li>
-</ul>
-
-           
-        </div>
-        <div>
-          <h3>Servicios</h3>
-          <ul>
-            <li>Branding urbano</li>
-            <li>Product design</li>
-            <li>Consultoría smart</li>
-          </ul>
+      <div>
+        <!-- Replace hero.jpg with your hero image filename if different -->
+        <div class="card" style="padding:0; overflow:hidden;">
+          <img src="hero.jpg" alt="Nuelav Company hero image" style="width:100%; height:100%; object-fit:cover; display:block;" />
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <div class="container">
-        <h2>Contacto</h2>
-        <p>Escríbenos a <a href="mailto:hola@nuelavcompany.com">hola@nuelavcompany.com</a></p>
-        <p><a class="btn-outline" href="https://www.linkedin.com">LinkedIn</a></p>
-      </div>
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Nuelav Company</h2>
+      <p class="muted">Nuelav Company is an urban brand studio focused on smart, design-driven solutions. We help teams and cities create products with cultural, social, and commercial impact.</p>
     </section>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <small>© <span id="year"></span> Nuelav Company — Todos los derechos reservados.</small>
+    <!-- VISION -->
+    <section id="vision" style="margin-top:28px;">
+      <h2>Our Vision</h2>
+      <p class="muted">We believe in applied innovation: projects that combine design, data, and technology to improve life in the city.</p>
+    </section>
+
+    <!-- PROJECTS + SERVICES -->
+    <section id="projects" class="grid">
+      <div>
+        <h2>Smart Projects</h2>
+        <p><strong>Liqui Liqui</strong> is an organic snack made from Ecuadorian green plantain. An authentic product where the land, culture, and artisanal craft express flavor, tradition and care. Natural, versatile and delicious — ideal for breakfast bowls, yogurt, fresh fruit, avocado, honey, or as an appetizer.</p>
+
+        <p class="muted">Flavor notes and pairings: garlic with beer, ginger with an aperitif or champagne, and salted plain with fruit, salads and snacks.</p>
+
+        <p>
+          <a class="btn-outline" href="https://www.liquilqui.es" target="_blank" rel="noopener noreferrer">Official Liqui Liqui website</a>
+        </p>
+
+        <ul>
+          <li>Product design</li>
+          <li>Go-to-market strategy</li>
+          <li>Urban validation</li>
+        </ul>
       </div>
+
+      <aside>
+        <h2>Services</h2>
+        <ul>
+          <li>Urban branding</li>
+          <li>Product design</li>
+          <li>Smart consulting</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="margin-top:40px;">
+      <h2>Contact</h2>
+      <p class="muted">Write to us at <a href="mailto:hola@nuelavcompany.com">hola@nuelavcompany.com</a></p>
+      <p><a class="btn-outline" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </section>
+
+    <footer>
+      <div class="muted">© 2025 Nuelav Company — All rights reserved.</div>
     </footer>
-  </main>
-
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </div>
 </body>
 </html>
